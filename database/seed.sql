@@ -1,0 +1,5 @@
+-- OPTIONAL test data. The app does NOT depend on this.
+-- Insert auth users via Supabase Auth first; then map auth_user_id below.
+-- Example only:
+-- insert into public.profiles (auth_user_id, email, user_type, full_name, location)
+-- values ('<uuid>', 'helper@example.com', 'helper', 'Sara K.', 'Dubai, UAE');
